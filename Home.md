@@ -21,7 +21,7 @@ Bunker is a page that mainly holds all of my weird game ideas and projects that 
 
 ### Additional Resources
 
-* 
+* [Help](https://github.com/Bunkergame/bunkergame.github.io/wiki/Help)
 
 
 
