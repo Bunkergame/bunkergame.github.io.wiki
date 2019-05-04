@@ -1,12 +1,15 @@
 ## Version 1.2
 
+* Login & Signup
 * Settings
 * Logout
 * Bunker 2 Demo
 * Chatroom
+* Updates
 
 
-*** Version History
+*** 
+> Version History
 
 ### Version 1.1
 
