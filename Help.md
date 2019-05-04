@@ -10,3 +10,9 @@ Creating an account requires an email, password, and a valid name.
 * Make sure you have entered a valid email
 * Make sure your account hasn't been created before
 * Password must be 6 letters or longer
+
+
+## Chatroom
+* Connection may be not secured
+* Logout and try again, you may not be authorized
+* Email must be verified
