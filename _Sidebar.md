@@ -7,4 +7,4 @@
 * Contribute
 * [Help](https://github.com/Bunkergame/bunkergame.github.io/wiki/Help)
 
-> All subpages are within the above
+> All subpages are within the links above
