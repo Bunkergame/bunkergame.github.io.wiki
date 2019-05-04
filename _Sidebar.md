@@ -1,8 +1,10 @@
 ### Contents
 
 * [Home](https://github.com/Bunkergame/bunkergame.github.io/wiki)
-* [Things To Do]()
-* [Updates]()
+* [Things To Do](https://github.com/Bunkergame/bunkergame.github.io/Things-To-Do)
+* [Updates](https://github.com/Bunkergame/bunkergame.github.io/Updates)
 * Hack The Site
 * Contribute
-* [Help]()
+* [Help](https://github.com/Bunkergame/bunkergame.github.io/wiki/Help)
+
+> All subpages are within the above
