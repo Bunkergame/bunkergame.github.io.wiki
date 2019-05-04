@@ -14,7 +14,7 @@ Bunker is a page that mainly holds all of my weird game ideas and projects that 
 
 ### Where is the site?
 
-[The Bunker](bunkergame.github.io)
+Just simply click on [this link](bunkergame.github.io)
 
 
 ***
