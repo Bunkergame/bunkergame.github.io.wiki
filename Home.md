@@ -4,7 +4,7 @@ Welcome to the Bunker wiki! Here you will find more information about the page.
 
 Bunker is a page that mainly holds all of my weird game ideas and projects that can be played around with, mostly based on Javascript and some Java. This site is also created so I could learn more about (all the features of) Google's Firebase API.
 
-## How do I Play or Test or just Fool Around on this page?
+### How do I Play?
 
 1. Sign in or create an account. 
 2. Go to settings to verify your account - a message will be sent to your inbox with a link (click on that).
@@ -12,5 +12,5 @@ Bunker is a page that mainly holds all of my weird game ideas and projects that 
 4. Play the game. Or, this wiki page will have the variables for each game in which you can hack and enjoy.
 > why would you hack it tho <
 
-
+### 
 
