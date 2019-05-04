@@ -1,6 +1,6 @@
 Welcome to the Bunker wiki! Here you will find more information about the page.
 
-## What is Bunker?
+### What is the Bunker?
 
 Bunker is a page that mainly holds all of my weird game ideas and projects that can be played around with, mostly based on Javascript and some Java. This site is also created so I could learn more about (all the features of) Google's Firebase API.
 
@@ -12,10 +12,19 @@ Bunker is a page that mainly holds all of my weird game ideas and projects that 
 4. Play the game. Or, this wiki page will have the variables for each game in which you can hack and enjoy.
 > Notice: email must valid for verification and password must exceed 6 characters
 
-### Table of Contents
+### Where is the site?
 
-hola muchacha
+[The Bunker](bunkergame.github.io)
+
+
 ***
+
+### Additional Resources
+
+* 
+
+
+
 
 
 
