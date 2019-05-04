@@ -7,8 +7,6 @@
 * Chatroom
 * Updates
 
-
-*** 
 > Version History
 
 ### Version 1.1
